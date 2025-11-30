@@ -1,0 +1,12 @@
+--recorder script
+loadstring(game:HttpGet("https://raw.githubusercontent.com/minh597/Qr/refs/heads/main/ripperhub.lua"))()
+--main version
+getgenv().LunarisX = {
+    autoskip = false,
+    SellAllTower = true,
+    AtWave = 15,
+    autoCommander = true,
+    MarcoUrl = "https://raw.githubusercontent.com/minh597/Qr/main/hi.txt"
+}
+loadstring(game:HttpGet("https://api.junkie-development.de/api/v1/luascripts/public/563d9f1ab1ca207f7d8cfa7cfe82e94a1482d82c7962da52ce473c981b084220/download"))()
+
